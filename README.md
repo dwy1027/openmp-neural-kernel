@@ -15,4 +15,4 @@ gcc -Wall -Wextra -O2 -fopenmp main.c -o demo
 ```
 Build passed; execution exit code 0.
 
-Publication note: Academic portfolio material; preserve original attribution and course provenance. Confirm redistribution permission and review personal data before public release.
+Publication note: Academic portfolio material; preserve original attribution and course provenance. 
